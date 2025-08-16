@@ -1,3 +1,12 @@
+# streamlit
+# torch
+# torchvision
+# pillow
+# numpy
+# pandas
+# plotly
+# opencv-python
+
 streamlit
 torch
 torchvision
@@ -5,4 +14,12 @@ pillow
 numpy
 pandas
 plotly
-opencv-python
+
+streamlit
+pandas
+plotly
+opencv-python-headless==4.10.0.84
+Pillow
+torch
+torchvision
+numpy
